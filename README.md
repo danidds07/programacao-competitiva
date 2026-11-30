@@ -4,10 +4,7 @@
 
 <p><img alt="C" src="https://img.shields.io/badge/language-C-A8B9CC?style=flat-square&labelColor=1B2632&logo=c&logoColor=white"> <img alt="C++" src="https://img.shields.io/badge/language-C%2B%2B17-00599C?style=flat-square&labelColor=1B2632&logo=cplusplus&logoColor=white"> <img alt="29 problems" src="https://img.shields.io/badge/problems-29-5A8F6A?style=flat-square&labelColor=1B2632"> <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/license-MIT-8A6A3F?style=flat-square&labelColor=1B2632"></a></p>
 
-**29 problemas resolvidos em C e C++**: os contests da disciplina de programação competitiva da UNESP Bauru, do básico a grafos e árvore geradora mínima.
-
-Cada pasta é um contest. As soluções são minhas, escritas durante o semestre, e foram enviadas
-aos juízes on-line de onde os problemas vêm (CSES, Codeforces, AtCoder e SPOJ).
+Resolvi estes 29 problemas em C e C++ nos contests da disciplina de Programação Competitiva da UNESP Bauru, entre março e maio de 2026. Cada pasta é um contest, do básico a grafos e árvore geradora mínima; as soluções são minhas e foram enviadas aos juízes de onde os problemas vêm (CSES, Codeforces, AtCoder e SPOJ), dentro do limite de tempo e memória de cada um.
 
 ## Contests
 
@@ -19,6 +16,8 @@ aos juízes on-line de onde os problemas vêm (CSES, Codeforces, AtCoder e SPOJ)
 | [contest-08](contest-08) | Grafos: BFS, DFS, bipartição e ciclos | Building Roads, Building Teams, Message Route, Round Trip, Monsters |
 | [contest-11](contest-11) | Árvore geradora mínima e union-find | Road Reparation, Road Construction, Hierarchy, Hongcow Builds A Nation, Fullmetal Alchemist |
 
+Tecnologias: C11 | C++17 | GCC
+
 ## Como compilar
 
 ```bash
@@ -27,8 +26,6 @@ g++ -std=c++17 -O2 "contest-08/Monsters.cpp" -o solucao
 ./solucao < entrada.txt
 ```
 
-Todas as soluções compilam com GCC 15 (`-std=c11` para C, `-std=c++17` para C++) e leem da entrada padrão.
+Todas compilam com GCC 15 (`-std=c11` para C, `-std=c++17` para C++) e leem da entrada padrão.
 
-## Autor
-
-Desenvolvido por [Daniel Augusto Silva](https://github.com/danidds07).
+Feito por [Daniel Augusto Silva](https://github.com/danidds07).
